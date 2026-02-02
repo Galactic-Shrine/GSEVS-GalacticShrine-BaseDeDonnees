@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+	  <TargetFrameworks>$(Frameworks)</TargetFrameworks>
+    <Product>$(AssemblyName.Replace("GalacticShrine",  $(Authors)).Replace(".",  " ")) $(Product)</Product>
+    <AssemblyTitle>$(Product)</AssemblyTitle>
+    <AssemblyVersion>1.0.0.26</AssemblyVersion>
+    <Configurations>Debug;Patch Correctif;Minor;Major;Release</Configurations>
+  </PropertyGroup>
+
+</Project>
